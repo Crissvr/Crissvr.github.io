@@ -8,6 +8,10 @@
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth ;
+}
+
 img {
     width: 100%;
     display: flex;
@@ -60,7 +64,7 @@ nav {
     width: 0;
     bottom: 0;
     left: 0;
-    background-color: #1d4ed8;
+    background-color: #9966cc;
     transition: all 0.3s ease;
 }
 
@@ -72,14 +76,14 @@ nav {
     padding: 1rem 2rem;
     font-size: 1rem;
     color: #fff;
-    background-color: #1d4ed8;
+    background-color: #663399;
     border-radius: 5px;
     cursor: pointer;
     transition: all 0.3s ease;
 }
 
 .btn:hover{
-    background-color: #1e40af;
+    background-color: #9966cc;
 }
 
 .nav-socials{
@@ -99,8 +103,8 @@ nav {
 
 .nav-socials a:hover{
     color: #fff;
-    background-color: #1d4ed8;
-    border-color: #1d4ed8;
+    background-color: #9966cc;
+    border-color: #ccc;
 }
 
 .container{
@@ -111,7 +115,7 @@ nav {
 
 .blur{
     position: absolute;
-    box-shadow: 0 0 1000px 50px #1d4ed8;
+    box-shadow: 0 0 1000px 60px #9966cc;
     z-index: -100;
 }
 
@@ -162,7 +166,7 @@ header .image::before{
     font-size: 38rem;
     font-weight: 400;
     line-height: 20rem;
-    color: #1d4ed8;
+    color: #663399;
     opacity: 0.2;
     z-index: -100;
 }
@@ -183,7 +187,7 @@ section .header{
 .features{
     margin-top: 4rem;
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(4, 1fr);
     gap: 2rem;
 }
 
@@ -202,7 +206,7 @@ section .header{
 
 .features .card span{
     display: inline-block;
-    background-color: #1e40af;
+    background-color: #9966cc;
     padding: 2px 9px;
     margin-bottom: 1rem;
     font-size: 1.75rem;
@@ -228,7 +232,7 @@ section .header{
 }
 
 .features .card a:hover{
-    color: #1e40af;
+    color: #9966cc;
 }
 
 .skills{
@@ -246,8 +250,33 @@ section .header{
     transition: all 0.3s ease;
 }
 
-.skills .card:hover{
-    background-color: #323232;
+.skills #html5:hover{
+    background-color: #f54927;
+    border-color: #fff;
+}
+
+.skills #css3:hover{
+    background-color: #663399;
+    border-color: #fff;
+}
+
+.skills #js:hover{
+    background-color: #f0db4f;
+    border-color: #fff;
+}
+
+.skills #blender:hover{
+    background-color: #ea7600;
+    border-color: #fff;
+}
+
+.skills #ps-photo:hover{
+    background-color: #31a8ff;
+    border-color: #fff;
+}
+
+.skills #ps-video:hover{
+    background-color: #331e55;
     border-color: #fff;
 }
 
@@ -326,8 +355,8 @@ section .header{
 }
 
 .projects .card button:hover{
-    background-color: #1e40af;
-    border-color: #1e40af;
+    background-color: #9966cc;
+    border-color: #663399;
 }
 
 footer{
@@ -364,8 +393,8 @@ footer .column .socials a{
 
 footer .column .socials a:hover{
     color: #fff;
-    background-color: #1d4ed8;
-    border-color: #1d4ed8;
+    background-color: #9966cc;
+    border-color: #663399;
 }
 
 footer .column h4{
@@ -383,7 +412,35 @@ footer .column > a{
 }
 
 footer .column > a:hover{
-    color: #1d4ed8;
+    color: #9966cc;
+}
+
+.to-top {
+    color: #ccc;
+    border: 1px solid #ccc;
+    padding: 5px 10px;
+    font-size: 1.25rem;
+    border-radius: 100%;
+    transition: all 0.3 ease;
+    position: fixed;
+    bottom: 32px;
+    right: 32px;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.to-top:hover {
+    color: #fff;
+    background-color: #663399;
+    border-color: #9966cc;
+}
+
+.to-top.active {
+    bottom: 32px;
+    pointer-events: auto;
+    opacity: 1;
 }
 
 .copyright{
